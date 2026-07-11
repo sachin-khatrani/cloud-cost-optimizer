@@ -1,0 +1,62 @@
+{
+  "records": [
+    {
+      "resource_id": "disk-json1abc",
+      "resource_type": "Managed Disk",
+      "service": "Storage",
+      "subscription_id": "sub-json111",
+      "resource_group": "rg-json-test",
+      "region": "westeurope",
+      "state": "Unattached",
+      "attached": false,
+      "last_used_date": "2026-03-14",
+      "monthly_cost": 18.25,
+      "billing_period": "2026-06",
+      "meter_category": "Storage",
+      "tags": {"Name": "json-orphan-disk"}
+    },
+    {
+      "resource_id": "vm-json2def",
+      "resource_type": "Virtual Machine",
+      "service": "Compute",
+      "subscription_id": "sub-json111",
+      "resource_group": "rg-json-test",
+      "region": "westeurope",
+      "state": "deallocated",
+      "last_used_date": "2026-04-20",
+      "monthly_cost": 16.80,
+      "billing_period": "2026-06",
+      "meter_category": "Virtual Machines",
+      "tags": {"Name": "json-stopped-vm"}
+    },
+    {
+      "resource_id": "pip-json3ghi",
+      "resource_type": "Public IP",
+      "service": "Network",
+      "subscription_id": "sub-json111",
+      "resource_group": "rg-json-test",
+      "region": "westeurope",
+      "attached": false,
+      "last_used_date": "2026-05-05",
+      "monthly_cost": 3.20,
+      "billing_period": "2026-06",
+      "meter_category": "Networking",
+      "tags": {"Name": "json-unused-pip"}
+    },
+    {
+      "resource_id": "vm-json4jkl",
+      "resource_type": "Virtual Machine",
+      "service": "Compute",
+      "subscription_id": "sub-json111",
+      "resource_group": "rg-json-test",
+      "region": "westeurope",
+      "state": "running",
+      "cpu_utilization_pct": 76.3,
+      "last_used_date": "2026-07-09",
+      "monthly_cost": 145.00,
+      "billing_period": "2026-06",
+      "meter_category": "Virtual Machines",
+      "tags": {"Name": "json-prod-vm"}
+    }
+  ]
+}

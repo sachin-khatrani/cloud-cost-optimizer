@@ -1,0 +1,58 @@
+{
+  "records": [
+    {
+      "resource_id": "vol-0json1abc",
+      "resource_type": "EBS Volume",
+      "service": "AmazonEC2",
+      "account_id": "111122223333",
+      "region": "eu-west-1",
+      "state": "available",
+      "attached": false,
+      "last_used_date": "2026-03-11",
+      "monthly_cost": 21.75,
+      "billing_period": "2026-06",
+      "usage_type": "EBS:VolumeUsage.gp3",
+      "tags": {"Name": "json-orphan-vol"}
+    },
+    {
+      "resource_id": "i-0json2def",
+      "resource_type": "EC2 Instance",
+      "service": "AmazonEC2",
+      "account_id": "111122223333",
+      "region": "eu-west-1",
+      "state": "stopped",
+      "last_used_date": "2026-04-18",
+      "monthly_cost": 11.40,
+      "billing_period": "2026-06",
+      "usage_type": "BoxUsage:t3.small",
+      "tags": {"Name": "json-stopped-instance"}
+    },
+    {
+      "resource_id": "eipalloc-0json3ghi",
+      "resource_type": "Elastic IP",
+      "service": "AmazonEC2",
+      "account_id": "111122223333",
+      "region": "eu-west-1",
+      "attached": false,
+      "last_used_date": "2026-05-02",
+      "monthly_cost": 3.60,
+      "billing_period": "2026-06",
+      "usage_type": "ElasticIP:IdleAddress",
+      "tags": {"Name": "json-unused-ip"}
+    },
+    {
+      "resource_id": "i-0json4jkl",
+      "resource_type": "EC2 Instance",
+      "service": "AmazonEC2",
+      "account_id": "111122223333",
+      "region": "eu-west-1",
+      "state": "running",
+      "cpu_utilization_pct": 82.5,
+      "last_used_date": "2026-07-09",
+      "monthly_cost": 130.00,
+      "billing_period": "2026-06",
+      "usage_type": "BoxUsage:c5.xlarge",
+      "tags": {"Name": "json-prod-instance"}
+    }
+  ]
+}
